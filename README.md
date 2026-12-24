@@ -35,11 +35,19 @@ proteomic, genetic, epigenetic and structural evidence.
 
 ## Data availability
 
-Primary molecular datasets are publicly available through
-GEO and ProteomeXchange/PRIDE using the accessions listed
-in the manuscript. Project-generated processed data and
-working files should be interpreted according to the
-manuscript's Data Availability statement.
+The primary molecular datasets analysed in the study are publicly 
+available through the Gene Expression Omnibus (GEO; GSE119136, GSE129752, 
+GSE18885, GSE302908, GSE294965, GSE303481, GSE298999, GSE108109, GSE108112 
+and GSE312306) and ProteomeXchange/PRIDE (PXD079232). Additional published 
+genetic, epigenetic and external plasma-proteomics evidence is identified 
+in the manuscript.
+
+The research compendium, including the manuscript, figures, tables, 
+supplementary tables, figure source data and supporting documentation, is archived on Zenodo:
+https://doi.org/10.5281/zenodo.25593777
+
+The GitHub repository provides the browsable project files:
+https://github.com/bishwa-ux/PR3-GPA-Integrated-Multiomics
 
 ## Reproducibility
 
@@ -53,12 +61,6 @@ Bishwa Bishnu Behera
 Department of Biosciences, Sri Sathya Sai Institute of
 Higher Learning, Puttaparthi, Andhra Pradesh, India.
 ORCID: 0009-0009-2996-9230
-
-## License
-
-A repository license has not yet been selected.
-Do not redistribute this package as an openly licensed
-resource until the author selects and applies a license.
 
 ## License and third-party materials
 
