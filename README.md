@@ -44,7 +44,7 @@ in the manuscript.
 
 The research compendium, including the manuscript, figures, tables, 
 supplementary tables, figure source data and supporting documentation, is archived on Zenodo:
-https://doi.org/10.5281/zenodo.25595065
+https://doi.org/10.5281/zenodo.25593776
 
 The GitHub repository provides the browsable project files:
 https://github.com/bishwa-ux/PR3-GPA-Integrated-Multiomics
