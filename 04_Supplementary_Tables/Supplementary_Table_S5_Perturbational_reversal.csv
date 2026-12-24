@@ -1,0 +1,6 @@
+"Compound","Reversal_genes","Disease_UP_genes_reversed","Disease_DOWN_genes_reversed","Adjusted_P_value","Interpretation"
+"Compound","Reversal genes","Disease-UP genes reversed","Disease-DOWN genes reversed","Adjusted P","Interpretation"
+"Ro-106-9920","15","10","5","0.000308","Top exploratory signature reversal"
+"Sirolimus","12","8","4","0.014","Secondary exploratory comparator"
+"Afatinib","12","9","3","0.014","Secondary exploratory comparator"
+"Shared core","CFH; COL3A1; EGR1; FOS; GADD45B","—","—","—","All five genes directionally reversed in all three perturbations"

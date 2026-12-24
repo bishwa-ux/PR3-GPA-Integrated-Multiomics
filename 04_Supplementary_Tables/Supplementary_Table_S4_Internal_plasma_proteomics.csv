@@ -1,0 +1,7 @@
+"Protein_group","Contrast","logFC","P_value","FDR","Interpretation"
+"Protein/group","Contrast","logFC","P value","FDR","Interpretation"
+"PRTN3-containing group P24158;U3KPS2","PR3-active vs MPO-active","0.4784","0.1525","0.3834","Not significant; no direct subtype-specific abundance evidence"
+"PRTN3-containing group P24158;U3KPS2","PR3-active vs PR3-remission","1.0884","0.0002885","0.001971","Activity-associated contrast"
+"PRTN3-containing group P24158;U3KPS2","PR3-active vs healthy","2.2054","—","5.037×10⁻⁸","Activity/group-associated contrast"
+"MPO group P05164;P05164-3","PR3-active vs MPO-active","−0.3452","0.4825","0.7132","Not significant"
+"All protein groups","PR3-active vs MPO-active","—","—","70 FDR<0.05","649 protein groups tested"

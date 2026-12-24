@@ -1,0 +1,3 @@
+"Gene","Variant","Maximum_PP_H4","Tissues_with_PP_H4_ge_0.8","Whole_blood_PP_H4","Stratum_note"
+"PRTN3","rs61242663",0.983,"Whole blood; Colon sigmoid","0.983; 0.9714; 0.9719","S15 Strata field blank; do not assign these rows specifically to PR3 or GPA"
+"HCG9","rs419862",1,"Adipose subcutaneous; Adipose visceral; Adrenal gland; Colon sigmoid","0","Rows labelled PR3; whole-blood PP.H4 is zero"

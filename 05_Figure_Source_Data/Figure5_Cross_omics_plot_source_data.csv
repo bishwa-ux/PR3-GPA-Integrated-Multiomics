@@ -1,0 +1,151 @@
+"gene","domain","original_evidence","evidence_class"
+"PRTN3","Genetics","PR3/GPA-associated intergenic AZU1-PRTN3 locus; causal gene unresolved","Evidence described"
+"PRTN3","eQTL
+colocalisation","High whole-blood PRTN3 PP.H4 reported; S15 stratum unspecified; not cell-specific","Evidence described"
+"PRTN3","Epigenetics","Targeted AAV methylation and histone evidence; not PR3-specific","Evidence described"
+"PRTN3","Nasal
+transcriptomics","No gene-level FDR-significant signal","Evidence described"
+"PRTN3","Blood
+transcriptomics","No robust FDR signal in primary blood analyses; separate mixed-serotype relapse signal is not GPA-specific","Evidence described"
+"PRTN3","Renal
+spatial","No detectable renal Xenium signal","Evidence described"
+"PRTN3","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"PRTN3","Metabolomics","No gene-level inference; cohort strongly confounded by renal function","No gene-level inference"
+"PRTN3","PR3
+specificity","Genetic association is PR3-related; expression evidence is not PR3-specific","Evidence described"
+"SERPINA1","Genetics","Published PR3/GPA association; includes PI*Z","Evidence described"
+"SERPINA1","eQTL
+colocalisation","Not established in curated S15 evidence","Not established"
+"SERPINA1","Epigenetics","Not established","Not established"
+"SERPINA1","Nasal
+transcriptomics","No established robust signal","Not established"
+"SERPINA1","Blood
+transcriptomics","No established robust signal","Not established"
+"SERPINA1","Renal
+spatial","No established candidate-specific evidence","Not established"
+"SERPINA1","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"SERPINA1","Metabolomics","No gene-level inference","No gene-level inference"
+"SERPINA1","PR3
+specificity","PR3/GPA genetic association; other layers unresolved","Evidence described"
+"AZU1","Genetics","Same intergenic AZU1-PRTN3 association; no independent AZU1-specific causal attribution","Evidence described"
+"AZU1","eQTL
+colocalisation","Not established","Not established"
+"AZU1","Epigenetics","Not established","Not established"
+"AZU1","Nasal
+transcriptomics","No established robust signal","Not established"
+"AZU1","Blood
+transcriptomics","No established robust signal","Not established"
+"AZU1","Renal
+spatial","No established candidate-specific evidence","Not established"
+"AZU1","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"AZU1","Metabolomics","No gene-level inference","No gene-level inference"
+"AZU1","PR3
+specificity","Nearby-locus annotation only; gene attribution unresolved","Evidence described"
+"HCG9","Genetics","Published PR3 association","Evidence described"
+"HCG9","eQTL
+colocalisation","High PP.H4 in several tissues; whole-blood PP.H4 = 0","Evidence described"
+"HCG9","Epigenetics","Not established","Not established"
+"HCG9","Nasal
+transcriptomics","No established robust signal","Not established"
+"HCG9","Blood
+transcriptomics","No established robust signal","Not established"
+"HCG9","Renal
+spatial","No established candidate-specific evidence","Not established"
+"HCG9","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"HCG9","Metabolomics","No gene-level inference","No gene-level inference"
+"HCG9","PR3
+specificity","PR3 genetic association; MHC/LD and tissue context complicate interpretation","Evidence described"
+"HLA-DPB1","Genetics","Published PR3/GPA association","Evidence described"
+"HLA-DPB1","eQTL
+colocalisation","Not established","Not established"
+"HLA-DPB1","Epigenetics","Not established","Not established"
+"HLA-DPB1","Nasal
+transcriptomics","No established robust signal","Not established"
+"HLA-DPB1","Blood
+transcriptomics","No established robust signal","Not established"
+"HLA-DPB1","Renal
+spatial","No established candidate-specific evidence","Not established"
+"HLA-DPB1","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"HLA-DPB1","Metabolomics","No gene-level inference","No gene-level inference"
+"HLA-DPB1","PR3
+specificity","PR3/GPA genetic association","Evidence described"
+"ATF3","Genetics","No established candidate-specific evidence","Not established"
+"ATF3","eQTL
+colocalisation","Not established","Not established"
+"ATF3","Epigenetics","Not established","Not established"
+"ATF3","Nasal
+transcriptomics","No established robust signal","Not established"
+"ATF3","Blood
+transcriptomics","No established robust signal","Not established"
+"ATF3","Renal
+spatial","AAV-associated renal candidate; compartment and model limitations apply","Evidence described"
+"ATF3","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"ATF3","Metabolomics","No gene-level inference","No gene-level inference"
+"ATF3","PR3
+specificity","Not established","Not established"
+"JUN","Genetics","No established candidate-specific evidence","Not established"
+"JUN","eQTL
+colocalisation","Not established","Not established"
+"JUN","Epigenetics","Not established","Not established"
+"JUN","Nasal
+transcriptomics","No established robust signal","Not established"
+"JUN","Blood
+transcriptomics","No established robust signal","Not established"
+"JUN","Renal
+spatial","AAV-associated renal candidate; compartment and model limitations apply","Evidence described"
+"JUN","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"JUN","Metabolomics","No gene-level inference","No gene-level inference"
+"JUN","PR3
+specificity","Not established","Not established"
+"NR4A1","Genetics","No established candidate-specific evidence","Not established"
+"NR4A1","eQTL
+colocalisation","Not established","Not established"
+"NR4A1","Epigenetics","Not established","Not established"
+"NR4A1","Nasal
+transcriptomics","No established robust signal","Not established"
+"NR4A1","Blood
+transcriptomics","No established robust signal","Not established"
+"NR4A1","Renal
+spatial","AAV-associated renal candidate; compartment and model limitations apply","Evidence described"
+"NR4A1","Plasma
+proteomics","No reported candidate-specific protein finding","Evidence described"
+"NR4A1","Metabolomics","No gene-level inference","No gene-level inference"
+"NR4A1","PR3
+specificity","Not established","Not established"
+"KRT14","Genetics","No established candidate-specific evidence","Not established"
+"KRT14","eQTL
+colocalisation","Not established","Not established"
+"KRT14","Epigenetics","Not established","Not established"
+"KRT14","Nasal
+transcriptomics","Not evaluated as a candidate","Not evaluated"
+"KRT14","Blood
+transcriptomics","Not evaluated as a candidate","Not evaluated"
+"KRT14","Renal
+spatial","Not evaluated as a candidate","Not evaluated"
+"KRT14","Plasma
+proteomics","Exploratory PR3-active-associated protein; origin unresolved","Exploratory"
+"KRT14","Metabolomics","No gene-level inference","No gene-level inference"
+"KRT14","PR3
+specificity","PR3-active plasma association; exploratory","Exploratory"
+"KRT1","Genetics","No established candidate-specific evidence","Not established"
+"KRT1","eQTL
+colocalisation","Not established","Not established"
+"KRT1","Epigenetics","Not established","Not established"
+"KRT1","Nasal
+transcriptomics","Not evaluated as a candidate","Not evaluated"
+"KRT1","Blood
+transcriptomics","Not evaluated as a candidate","Not evaluated"
+"KRT1","Renal
+spatial","Not evaluated as a candidate","Not evaluated"
+"KRT1","Plasma
+proteomics","Exploratory PR3-active-associated protein; origin unresolved","Exploratory"
+"KRT1","Metabolomics","No gene-level inference","No gene-level inference"
+"KRT1","PR3
+specificity","PR3-active plasma association; exploratory","Exploratory"

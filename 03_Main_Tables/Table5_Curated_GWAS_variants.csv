@@ -1,0 +1,9 @@
+"Variant","Chromosome","Position_hg38","Effect_allele","Nearby_gene_annotation","Subgroup","Odds_ratio","P_value","Annotation_type","Evidence_source","Evidence_status","Minus_log10_P"
+"rs61242663",19,836059,"T","AZU1; PRTN3","Anti-PR3",1.43,2.49e-11,"Intergenic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",10.6038006529043
+"rs61242663",19,836059,"T","AZU1; PRTN3","GPA",1.38,7.72e-10,"Intergenic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",9.11238269966426
+"rs62132293",19,838178,"G","AZU1; PRTN3","Anti-PR3",1.37,5.82e-11,"Intergenic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",10.2350770153501
+"rs112635299",14,94371805,"T","SERPINA2; SERPINA1","Anti-PR3",2.29,1.2e-09,"Intergenic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",8.92081875395237
+"rs112635299",14,94371805,"T","SERPINA2; SERPINA1","GPA",2.36,8.91e-11,"Intergenic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",10.0501222959631
+"rs1042169",6,33080909,"A","HLA-DPB1","Anti-PR3",0.17,4.08e-96,"Exonic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",95.3893398369101
+"rs1042169",6,33080909,"A","HLA-DPB1","GPA",0.3,5.3e-73,"Exonic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",72.2757241303992
+"rs419862",6,29977115,"C","HCG9","Anti-PR3",0.66,2.98e-09,"ncRNA intronic","Published 2026 GWAS; Table 1","Published association; not independently reanalysed",8.52578373592375

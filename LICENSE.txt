@@ -1,0 +1,31 @@
+CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL
+
+Copyright (c) 2026 Bishwa Bishnu Behera.
+
+Unless otherwise indicated, the original materials authored
+by Bishwa Bishnu Behera and included in this repository,
+including the manuscript, original figures, tables and
+figure-source files, are licensed under the Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+
+License deed:
+https://creativecommons.org/licenses/by/4.0/
+
+Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt the licensed original materials,
+including for commercial purposes, provided that appropriate
+credit is given, a link to the license is supplied, and
+changes are indicated as required by the license.
+
+THIRD-PARTY MATERIALS AND DATA
+
+This license does not relicense third-party datasets,
+published works, images, text, or other materials included
+or referenced in this repository. Such materials remain
+subject to their respective owners' rights and original
+terms of use. Users are responsible for checking those terms.
+
+The CC BY 4.0 license applies only to original materials
+for which the author has the necessary rights to grant it.

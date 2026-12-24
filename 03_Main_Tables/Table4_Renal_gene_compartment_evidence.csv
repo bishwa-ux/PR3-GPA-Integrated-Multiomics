@@ -1,0 +1,7 @@
+"Gene","Renal_compartment","Eligible_populations","Patient_level_lower_ANCA","Patient_level_FDR_significant","Adjusted_OR_below_1","Capture_adjusted_FDR_significant","Capture_adjusted_supported","Unstable_models","Interpretation"
+"ATF3","Glom.",28,11,1,19,6,2,9,"Glomerular evidence requires caution due to model instability"
+"JUN","Glom.",28,15,4,20,3,3,3,"Glomerular evidence requires caution due to model instability"
+"NR4A1","Glom.",28,16,12,24,6,6,7,"Glomerular evidence requires caution due to model instability"
+"ATF3","Other",29,25,6,27,15,15,0,"Broad non-glomerular association; capture-adjusted support"
+"JUN","Other",29,28,14,28,18,18,0,"Broad non-glomerular association; capture-adjusted support"
+"NR4A1","Other",29,28,25,29,27,27,0,"Broad non-glomerular association; capture-adjusted support"

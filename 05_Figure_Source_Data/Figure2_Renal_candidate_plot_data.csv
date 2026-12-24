@@ -1,0 +1,19 @@
+"Gene","Compartment","Metric","Count","Eligible"
+"ATF3","Glomerular","Patient-level FDR significant",1,28
+"JUN","Glomerular","Patient-level FDR significant",4,28
+"NR4A1","Glomerular","Patient-level FDR significant",12,28
+"ATF3","Other renal compartments","Patient-level FDR significant",6,29
+"JUN","Other renal compartments","Patient-level FDR significant",14,29
+"NR4A1","Other renal compartments","Patient-level FDR significant",25,29
+"ATF3","Glomerular","Capture-adjusted FDR significant",6,28
+"JUN","Glomerular","Capture-adjusted FDR significant",3,28
+"NR4A1","Glomerular","Capture-adjusted FDR significant",6,28
+"ATF3","Other renal compartments","Capture-adjusted FDR significant",15,29
+"JUN","Other renal compartments","Capture-adjusted FDR significant",18,29
+"NR4A1","Other renal compartments","Capture-adjusted FDR significant",27,29
+"ATF3","Glomerular","Unstable models",9,28
+"JUN","Glomerular","Unstable models",3,28
+"NR4A1","Glomerular","Unstable models",7,28
+"ATF3","Other renal compartments","Unstable models",0,29
+"JUN","Other renal compartments","Unstable models",0,29
+"NR4A1","Other renal compartments","Unstable models",0,29
